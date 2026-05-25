@@ -1,0 +1,14 @@
+name: 'PR Dependency Check'
+description: 'Enforce consistency between package.json and package-lock.json'
+author: 'ollieb89'
+inputs:
+  github-token:
+    description: 'GitHub Token to access PR files'
+    required: true
+    default: ${{ github.token }}
+runs:
+  using: 'node20'
+  main: 'dist/index.js'
+branding:
+  icon: 'package'
+  color: 'blue'
